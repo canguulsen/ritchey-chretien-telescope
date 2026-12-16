@@ -1,0 +1,11 @@
+metric,value,unit,condition,evidence
+effective_focal_length,1500,mm,archived sequential model,reported simulation
+entrance_pupil_diameter,100,mm,archived sequential model,reported simulation
+working_f_number,14.9996,dimensionless,configuration 1,reported simulation
+rms_geometric_spot_radius,0.049,um,0 degrees,reported simulation
+rms_geometric_spot_radius,0.167,um,+0.5 degrees,reported simulation
+rms_geometric_spot_radius,0.167,um,-0.5 degrees,reported simulation
+polychromatic_mtf,0.2962,dimensionless,53.96 cycles/mm cursor readout,reported simulation
+maximum_absolute_f_tan_distortion,1.3226,percent,documented field sweep,reported simulation
+maximum_distortion_target,1,percent,F-tan(theta) magnitude,design criterion
+plate_scale_per_pixel,0.517,arcsec/pixel,3.76 um pixel at 1500 mm EFL,analytical
